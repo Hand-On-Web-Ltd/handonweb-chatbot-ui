@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChatbotUI Demo</title>
+  <style>
+    body { margin: 0; padding: 20px; font-family: sans-serif; background: #f9fafb; }
+    #chat-container { width: 400px; height: 500px; margin: 0 auto; }
+  </style>
+</head>
+<body>
+  <div id="chat-container"></div>
+
+  <script src="../index.js"></script>
+  <script>
+    const chat = new ChatbotUI({
+      container: '#chat-container',
+      title: 'Support Chat',
+      placeholder: 'Ask us anything...',
+      theme: {
+        primaryColor: '#2563eb',
+      },
+      onSend: function(message) {
+        // Show typing indicator
+        chat.showTyping();
+
+        // Fake bot response after 1 second
+        setTimeout(function() {
+          chat.hideTyping();
+          chat.addMessage('Thanks for your message! We\'ll get back to you soon.', 'bot');
+        }, 1000);
+      },
+    });
+
+    // Welcome message
+    chat.addMessage('Hello! How can we help you today?', 'bot');
+  </script>
+</body>
+</html>

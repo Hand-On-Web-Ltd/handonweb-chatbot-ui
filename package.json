@@ -1,0 +1,17 @@
+{
+  "name": "handonweb-chatbot-ui",
+  "version": "1.0.0",
+  "description": "Drop-in chat interface widget for any web page. Vanilla JS, no framework needed. Mobile responsive with typing indicators.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/index.test.js"
+  },
+  "keywords": ["chatbot", "ui", "widget", "chat", "interface", "component", "vanilla-js"],
+  "author": "Hand On Web Ltd <outreach@handonweb.com> (https://www.handonweb.com)",
+  "license": "MIT",
+  "homepage": "https://www.handonweb.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Hand-On-Web-Ltd/handonweb-chatbot-ui.git"
+  }
+}
